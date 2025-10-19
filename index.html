@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Quiz App - Final Project</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>Quiz App</h1>
+    <p class="description">Answer 30 MCQs in 25 minutes!</p>
+
+    <div class="timer-box">
+      Time Left: <span id="timer">25:00</span>
+    </div>
+
+    <div class="progress-bar">
+      <div class="progress" id="progress"></div>
+    </div>
+
+    <div class="quiz-box" id="quizBox">
+      <div class="question-number">
+        Question <span id="qNum">1</span> of <span id="totalQ">30</span>
+      </div>
+
+      <div class="question" id="question">Loading question...</div>
+
+      <div class="options" id="options"></div>
+
+      <div class="controls">
+        <button id="next">Next</button>
+      </div>
+    </div>
+
+<div id="result" style="display:none;">
+  <h2 id="statusText"></h2> <!-- PASS / FAIL text -->
+  <p>Your Score: <span id="finalScore"></span></p>
+  <p id="message"></p>
+  <button id="restart">Restart Quiz</button>
+</div>
+
+
+  <script src="app.js"></script>
+</body>
+</html>
